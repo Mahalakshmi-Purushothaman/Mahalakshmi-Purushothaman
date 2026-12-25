@@ -1,8 +1,8 @@
 # Mahalakshmi Purushothaman
 
-**Generative AI & Agentic AI Engineer | Digital Architecture & Enterprise Transformation | 10+ Years in Software & Data Analytics**
+**Generative AI & Agentic AI Engineer | Digital Architecture, FinTech & Enterprise Transformation | 10+ Years in Software & Data Analytics**
 
-Software engineering and data analytics leader transitioning deep enterprise rigor (TCS & Cognizant across banking, insurance, and healthcare) into production **Generative AI, Agentic AI, RAG, Forward Deployment Engineering, and Digital Architecture**.
+Software engineering and data analytics leader bringing 10+ years of enterprise rigor (TCS & Cognizant across banking, insurance, and healthcare) to production **Generative AI, Agentic AI, RAG, Forward Deployment Engineering, Digital Architecture, and Quantitative/Financial AI**.
 
 ---
 
@@ -13,8 +13,10 @@ Software engineering and data analytics leader transitioning deep enterprise rig
 | **Generative AI & Agentic AI** | RAG pipelines, LangChain, semantic search, prompt engineering, conversational AI (`AWS Lex`, `Polly`, `Connect`, `Transcribe`) |
 | **Forward Deployment & Digital Architecture** | Production AI integration, resilient enterprise platforms, upstream-to-downstream data lineage, Azure ML |
 | **Digital Transformation & Reverse Engineering** | Legacy system dependency mapping, Agile delivery transitions, BRD-to-UAT governance, AI migration readiness |
-| **Healthcare & Financial AI** | Hospital claims prediction, healthcare policy recommendation systems, Guidewire billing, banking transactions |
-| **Data Engineering & Analytics** | Python (`Pandas`, `NumPy`, `Scikit-learn`), SQL performance tuning & indexing, DB2, real-time BI dashboards |
+| **Quant Trading, Finance & Investment Banking** | Data integrity & backtesting risk controls, audit-ready accounting/reconciliation AI, banking & billing systems, Guidewire |
+| **Healthcare AI & Analytics** | Hospital claims prediction, healthcare policy recommendation systems, real-time BI dashboards |
+| **Quantum Computing & Modeling** | Practical horizons for quantum algorithms in optimization, finance, and error-corrected computing |
+| **Data Engineering Fundamentals** | Python (`Pandas`, `NumPy`, `Scikit-learn`), SQL performance tuning & indexing, IBM DB2, backup/recovery |
 
 ---
 
@@ -22,9 +24,9 @@ Software engineering and data analytics leader transitioning deep enterprise rig
 
 - **[Enterprise-Architecture](https://github.com/Mahalakshmi-Purushothaman/Enterprise-Architecture)** — Enterprise architecture patterns, system design, and digital platform blueprints.
 - **[executive-portfolio](https://github.com/Mahalakshmi-Purushothaman/executive-portfolio)** — Curated executive & engineering portfolio showcase.
-- **[Generative-AI](https://github.com/Mahalakshmi-Purushothaman/Generative-AI)** — Applied Generative AI workflows, experiments, and reference notes.
+- **[Generative-AI](https://github.com/Mahalakshmi-Purushothaman/Generative-AI)** — Applied Generative AI workflows, RAG architectures, and reference notes.
 - **[LangChain](https://github.com/Mahalakshmi-Purushothaman/LangChain)** · **[Prompt-Engineering](https://github.com/Mahalakshmi-Purushothaman/Prompt-Engineering)** · **[Vector-Database](https://github.com/Mahalakshmi-Purushothaman/Vector-Database)** — Core LLM engineering building blocks.
-- **[Data_Analysis_Python](https://github.com/Mahalakshmi-Purushothaman/Data_Analysis_Python)** · **[Data_Analysis_SQL](https://github.com/Mahalakshmi-Purushothaman/Data_Analysis_SQL)** · **[Machine-Learning](https://github.com/Mahalakshmi-Purushothaman/Machine-Learning)** — Foundations of analytics and predictive modeling.
+- **[Data_Analysis_Python](https://github.com/Mahalakshmi-Purushothaman/Data_Analysis_Python)** · **[Data_Analysis_SQL](https://github.com/Mahalakshmi-Purushothaman/Data_Analysis_SQL)** · **[Machine-Learning](https://github.com/Mahalakshmi-Purushothaman/Machine-Learning)** — Foundations of analytics, SQL tuning, and predictive modeling.
 
 ---
 
